@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Git files
+.git
+.gitignore
+
+# Build outputs
+.next
+dist
+out
+coverage
+
+# OS-specific files
+.DS_Store
+Thumbs.db
